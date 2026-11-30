@@ -1,0 +1,769 @@
+🔹 Top 6 Databricks Interview Questions (Repeatedly Asked)
+1️.What happens internally when you submit a Databricks job?
+ (Driver, executors, cluster manager, task scheduling)
+
+2️.Difference between Job Cluster vs All-Purpose Cluster?
+ (When to use which + cost implications)
+
+3️.How does Delta Lake solve data reliability problems?
+ (ACID, schema enforcement, time travel)
+
+4️.Explain OPTIMIZE, Z-ORDER & VACUUM with use cases
+ (Performance tuning questions)
+
+5️.How do you handle incremental data loads in Databricks?
+ (Merge, CDC patterns, watermarking)
+
+6️.How do you reduce Databricks job run time & cost?
+ (Partitioning, caching, cluster sizing, autoscaling)
++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ Real-Time Interview Questions for Azure Data Engineer (ADF + Databricks) 🚀
+
+🔹 Azure Data Factory (ADF)
+1. A production ADF pipeline suddenly starts failing intermittently. How will you troubleshoot it?
+2. How would you design an ADF pipeline to handle both full load and incremental load?
+3. Your source system does not have a timestamp column. How will you implement incremental loading?
+4. How do you make ADF pipelines idempotent in real projects?
+5. How would you rerun a failed ADF pipeline without duplicating data?
+6. How do you handle API rate limits while using REST connectors in ADF?
+7. What approach would you take if an ADF copy activity is very slow for large datasets?
+8. How do you manage environment-specific configurations (DEV/QA/PROD) in ADF?
+9. How do you implement dynamic pipelines using metadata-driven design?
+10. How do you monitor and alert on ADF pipeline failures in real time?
+ 
+🔹 Databricks / PySpark
+11. A PySpark job runs fine for small data but fails for large volumes. How will you fix it?
+12. How do you handle data skew in Spark joins in production?
+13. Your Databricks job is consuming high memory. How will you optimize it?
+14. How do you design a scalable ETL framework in Databricks?
+15. What steps would you take if a Databricks job suddenly starts running slower than usual?
+16. How do you manage code versioning and deployments in Databricks?
+17. How do you handle schema changes coming from source systems?
+18. How do you process late-arriving data in batch pipelines?
+19. How do you reprocess historical data without impacting current data?
+20. How do you optimize Spark SQL queries in real-time projects?
+ 
+🔹 Delta Lake / Delta Live Tables
+21. Why would you choose Delta Lake over Parquet in production?
+22. How do you handle upserts using Delta Lake?
+23. How do you manage schema evolution in Delta tables?
+24. When would you use Delta Live Tables instead of traditional Spark jobs?
+25. How do you enforce data quality checks using Delta Live Tables?
+26. How do you handle deletes and updates in Delta tables?
+27. How do you perform time travel and rollback in Delta Lake?
+28. How do you manage partitioning strategies for Delta tables?
+ 
+🔹 Streaming / Real-Time Processing
+29. How do you design a real-time data pipeline using Databricks?
+30. How do you handle late and out-of-order events in streaming pipelines?
+31. How do you ensure exactly-once processing in streaming jobs?
+32. How do you manage checkpointing and state in Spark Structured Streaming?
+33. How do you handle streaming job failures without data loss?
+34. How do you scale streaming pipelines during peak traffic?
+35. How do you debug lag issues in streaming pipelines?
+ 
+🔹 Unity Catalog / Governance
+36. How do you implement data access control using Unity Catalog?
+37. How do you manage table-level and column-level security?
+------------------------------
+1)What is Databricks Runtime? what is current version and spark version using in your project
+2)What are the types of Databricks Runtimes?
+3)How to share Notebook to other Developers in Workspace?
+4)How to access one notebook variable into other notebooks?
+5)How to call one notebook from another notebook?
+6)How to exit a notebook with returning some output data?
+7)How to create Internal & External tables in Databricks?
+8)How to Access ADLS or Blob Storage in Databricks?
+9)What are the types of Cluster Modes in Databricks?
+10)What are the types of workloads we can use in Standard type Cluster?
+11)Can I use both Python 2 and Python 3 notebooks on the same cluster?
+12)What is pool? Why we use pool? How to create pool in Databricks?
+13)How many ways we can create variables in Databricks?
+14) What are the limitations in Jobs?
+15) Can I use %pip in notebook for installing packages or libraries?
+16) What are magic commndas in databricks and features of databricks?
+17) What are widgets usgae and importance?
+18) What are number of ways to mount ADLS storage account?
+19) Whar are the parameters requried to mount?
+20) What is databricks?what is secrete scope in databricks?
+21) How you need to give one of the data bricks note book to another who didn't have permission to accept your workspace?
+22) What are diff between blob storage and ADLS GEN2 ?
+23) What is meddallion architecture ?
+24) how do you run another notebook from a notebook ?
+25) how to do you pass parameter to another notebook ?
+26 how to return a value to the caller notebook ?
+27 what is unity catalog ?
+28 what is different types of cluster modes in databricks ?
+29 what is job cluster and interactive cluster ?
+30 what is single mode, standalone mode high-concurrency ?
+31. how to do you connect connect external databases from data bricks ?
+32. how to do you do incremental processing of files using databricks ?
+33. how to do you identify, at which line of code the job is taking more to get complete in your databricks codes ?
+34. how to do you shcedule a notebook in the databricks ?
+35. which cluster will you use for production jobs, why ?
+36. what is ADLS(Azure Data Lake Storage) and Azure Delta Lake ?
+37. what is default format of databricks tables ? what is format of Delta tables?
+38. what makes the difference bewteen Delta tables file format and parquet, how it differes with parquet.
+39. which information holds the delta_log folder in the delta tables
+40. what is time travel ? what is the max number of period of data you can get using time-travel?
+41. what is time-stamp and asOfVersionNumberVersion ? how to do you get it, which command will you use?
+42. what is vaccume in delta tables, what is default tenure days of delta tables histrical data?
+43. what is schema enforcment and shcma evolution in delta tables?
+44. How will you perfrom chages/upsert on tables?
+45. what is tuning techiniques on delta tables? what is z-ordering
+46. how will you implement incremental data extraction using datbricks fron on-prem SQL server database and files
+47. in a databricks jobs, there are running 100 jobs , after 87th job completion you databricks job gets failed.
+     Q1. Now, if you run the job again , will it start from 1 jobs onwards ? if Yes, I don't want such behaviour , I has     to pick up 88th jobs onwards, how will you implement it using pyspark.
+     Q2. if it continue on 88th job, what makes it to start from 88th jobs?
+48. what is auto-loader in databricks?
+49. how will you read .xml files in databricks?
+50.What factors contribute to the cost of running workloads in Azure Databricks?
+51.How can organizations optimize costs and manage expenses effectively in Azure Databricks?
+52.What techniques can be used to optimize performance in Azure Databricks?
+53.How does Azure Databricks handle resource management, cluster sizing, and job scheduling for performance optimization?
+54.What monitoring and logging capabilities are available in Azure Databricks for tracking cluster performance, job execution, and resource usage?
+55.How can organizations troubleshoot issues, diagnose failures, and optimize workloads in Azure Databricks?
+56.what is difference between Delta cachng and Spark Caching?
+57.what is difference between unity catalog and dbfs?
+58.What is Databricks and why is it used?
+59.Explain the concept of Delta Lake in Databricks.?
+60.How does Databricks optimize Spark performance?
+61.How does Databricks handle schema evolution in data lakes?
+62.What are some common data sources and sinks supported by Databricks?
+63.How does Databricks handle data security and compliance?
+64.What is the role of Apache Spark in Databricks?
+65.How does Databricks support data visualization and reporting?
+66.What are some best practices for optimizing performance in Databricks?
+67.Explain the concept of auto-scaling in Databricks.?
+68.How does Databricks support real-time analytics and monitoring?
+69.Explain the concept of workload isolation in Databricks?
+70.How does Databricks support automated data pipeline orchestration?
+71.What is databrick  and Lakehouse architecture?
+72.What is difference datalake and deltalake and data warehouse?
+73.What is star schema?
+74.What are some advantages of using Databricks over traditional data processing frameworks?
+75.How do you estimate the number of executors, memory, cpu crores for your Spark job?
+76.When do you need an auto scaling feature for your job cluster. In what scenario does auto scaling cause problems and should be avoided?
+77.How do you decide your Cloud VM type for your Spark cluster?
+78.What are cluster access modes and which access mode do you need for your production pipelines?
+79.What is Photon acceleration and when do you want to use Photon?
+80.What are delta table optimization?
+       -Delta table optimizaition
+        Partitioning
+  -File Management Optimization
+         Compacting
+ Z-Ordering
+-Data Skipping
+-Caching
+81.What is differnce spark cache and Dalta cache?
+82.How do you configure a Spark cluster in Azure Databricks?
+83.What are the advantages of using PySpark in Azure Databricks for data processing?
+84.Describe the concept of notebooks in Azure Databricks?
+85.How do Azure Databricks workspaces enhance collaboration?
+86.What is the Databricks File System (DBFS), and how is it used?
+87.How do you schedule jobs in Azure Databricks?
+88.Explain the significance of Delta Lake in Azure Databricks.
+89 What is delta lake
+90.What is data lakehouse architecture.
+91.Explain different techinques in Databricks?
+     The different techniques are:
+    1-Data Skipping and Z-Order Clustering (Delta Lake)
+    2-Caching
+    3-Autoscaling
+    4-Broadcast Joins
+    5-Partitioning
+    6-File Format Optimization
+    7-Optimize Command (Delta Lake)
+    8-Adaptive Query Execution
+    9-Efficient Use of Functions
+92.What is differnce between Managed Table and External table(UnManaged table)?
+93.What databricks Optimizing Clusters
+94.Explain about yourself with details about roles and responsiblites?
+95.Difference between Control Plane and Data Plane?
+96.What are service /resource will come under Control plane and Data plane.For ex:Data,DBFS etc
+97.if you create cluster with 4 VM, in which plane they will be allocated ?Control Plane and Data Plane?
+98.what are different types of cluster?
+99.Different cluster access modes and explain
+100.What are Dataframes and Datasets in Databricks/Spark?
+101.Tell me about Unit Catalog?
+102.What is the difference between Data lake and Delta lake?
+103.In which schenario you consider data flow or databricks for transformation/Processing?
+104.What all languages are supported in Databricks?
+105.How to do pytest in pyspark databricks?
+106.How build your first package and import in databricks?
+107.How to Optimize and Reduce the Cost of Azure Databricks Clusters up to 90%
+108.What is a medallion architecture?
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+1.What is the difference between Data Lake, Delta Lake, and Lakehouse architecture?
+2.Explain the Medallion Architecture in Azure Databricks.
+3.What is Delta Lake and why is it better than Parquet?
+4.Difference between managed tables and external tables in Databricks?
+5.What is the use of OPTIMIZE, VACUUM, and Z-ORDER in Delta Lake?
+6.Explain Spark transformations and actions with real examples?
+7.What causes data skew in Spark and how do you fix it?
+8.Difference between repartition() and coalesce() in PySpark?
+9.How does caching improve Spark performance?
+10.Explain broadcast join and when should we use it.
+11.Difference between cluster mode and local mode in Spark?
+12.What are narrow transformations and wide transformations in Spark?
+13.How do you handle incremental data loading in Databricks?
+15.Explain checkpointing in Spark Streaming?
+16.How do you optimize slow-running Databricks notebooks and Spark jobs?
+17.How does schema evolution work in delta lake ?
+18.What is autoloader in Databricks ?
+19.What is unity catalog in Databricks ?
+20.What are Delta Lake Time Travel and Versioning ?
+21.How does Delta lake ensure ACID transactions ?
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Databricks Fundamentals
+
+1. What is Databricks, and how does it differ from traditional Spark clusters?
+2. Explain the architecture of Databricks — how are clusters, jobs, and notebooks organized?
+3. What are the different cluster types available in Databricks?
+4. How does Databricks handle autoscaling and auto-termination?
+5. What is the role of the Databricks Workspace?
+6. What are Unity Catalog and its benefits in Databricks?
+7. Explain the difference between Databricks SQL, Databricks Machine Learning, and Databricks Data Engineering.
+8. What are DBFS and how is it different from cloud storage like S3 or ADLS?
+9. What is the purpose of the Databricks Repos feature?
+10. How can you integrate Databricks with Azure, AWS, or GCP?
+
+---
+
+🔹 Spark & Delta Lake
+
+11. What is Delta Lake, and why is it better than Parquet?
+12. Explain ACID transactions in Delta Lake.
+13. What is a Delta Log, and how does it maintain data consistency?
+14. How do you perform Time Travel in Delta Lake?
+15. What are MERGE INTO operations in Delta Lake?
+16. How do you optimize Delta Lake performance (e.g., Z-Ordering, Data Skipping, Vacuum)?
+17. Explain the difference between bronze, silver, and gold tables in a Databricks Lakehouse.
+18. What are the data retention and vacuuming policies in Delta Lake?
+19. How do you handle schema evolution and schema enforcement in Delta Lake?
+20. Explain Change Data Capture (CDC) implementation in Databricks using Delta.
+
+---
+
+Performance Optimization & Cluster Management
+
+21. How do you tune Spark jobs in Databricks for performance optimization?
+22. What are the key Spark configurations you usually tune in Databricks?
+23. How do you use Adaptive Query Execution (AQE) in Databricks?
+24. Explain how broadcast joins and skew joins are handled in Databricks.
+25. How do you debug and monitor jobs in Databricks (e.g., Ganglia, Spark UI, Event Logs)?
+26. What is Photon Engine, and how does it improve query performance?
+27. Explain how Delta Live Tables (DLT) work in Databricks.
+28. What are Databricks Jobs, and how do you schedule and monitor them?
+29. What is Databricks Autoloader, and how does it handle incremental data ingestion?
+30. How do you implement end-to-end ETL pipelines in Databricks using Delta, Autoloader, and Workflows?
+++++++++++++++++++++++++++++++++++++++++++++++++++
+Azure Data Engineering Interview Questions (5-10 Years)
+
+Azure Synapse Analytics
+
+49. What is Azure Synapse Analytics?
+
+50. Difference between dedicated SQL pool vs serverless SQL pool.
+
+51. What are distribution types in Synapse?
+
+52. What is polybase?
+
+53. What is CETAS (Create External Table As Select)?
+
+54. Difference between external tables and managed tables.
+
+55. How do you optimize large Synapse queries?
+
+56. What are materialized views in Synapse?
+
+Streaming & Real-Time
+
+57. How do you build real-time streaming pipelines in Azure?
+
+58. What is Structured Streaming in Spark?
+
+59. Difference between micro-batch and continuous streaming.
+
+60. How do you handle late arriving data in streaming pipelines?
+
+61. How would you integrate Event Hub with Databricks?
+
+Security & Governance
+
+62. How does Azure RBAC work?
+
+63. What is Managed Identity in Azure?
+
+64. How do you secure ADF pipelines accessing data lakes?
+
+65. What is Azure Key Vault integration with ADF?
+
+66. What is Azure Purview / Microsoft Purview used for?
+
+CI/CD & DevOps
+
+67. How do you implement CI/CD for Azure Data Factory?
+
+68. What is Git integration in ADF?
+
+69. How do you deploy pipelines across Dev Prod? QA
+
+70. How do you automate deployment using Azure DevOps pipelines?
+
+Monitoring & Troubleshooting
+
+71. How do you monitor ADF pipelines?
+
+72. What are Databricks job clusters vs interactive clusters?
+
+73. How do you troubleshoot failed Spark jobs?
+
+74. What metrics do you monitor for data pipelines performance?
+
+75. How do you implement logging frameworks for pipelines?
+
+Scenario-Based Questions (Most Important)
+
+76. Your pipeline processes 1TB data daily and suddenly becomes slow. How do you troubleshoot?
+
+77. How would you handle duplicate data ingestion in a data lake?
+
+78. Design a CDC pipeline from SQL Server to Azure Data Lake.
+
+79. How do you handle schema changes in upstream systems?
+
+80. A Databricks job is running out of memory. What steps will you take?
+
+81. How do you implement Slowly Changing Dimension (SCD Type 2) in Azure?
+
+82. How would you design data quality checks in pipelines?
+
+83. How would you process millions of small files efficiently?
+
+84. What is your approach for backfilling historical data?
+
+85. How do you reduce data pipeline costs in Azure?
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+🚀 Azure Databricks Interview Questions (Set 5)
+
+🔹 1️⃣ How do you handle duplicate records in a streaming pipeline?
+Answer:
+Approaches:
+Drop duplicates using watermark + key
+Use MERGE with business keys
+Maintain idempotent design
+Dedup at Silver layer
+In streaming, duplicates are expected — design for them.
+
+🔹 2️⃣ How do you identify skewed data before it causes failure?
+Answer:
+Data profiling (count by key)
+Check partition size distribution
+Analyze Spark UI for long-running tasks
+Use approx_count_distinct
+Prevention is cheaper than debugging.
+
+🔹 3️⃣ What is Broadcast Join and when should you use it?
+Answer:
+Broadcast sends small table to all executors.
+Use when:
+One table is significantly smaller
+Avoid shuffle-heavy joins
+Improve performance for dimension joins
+Avoid broadcasting large datasets → OOM risk.
+
+🔹 4️⃣ How do you tune partition size in Spark?
+Answer:
+Best practice:
+Target 128MB–512MB file size
+Adjust spark.sql.shuffle.partitions
+Use repartition for large writes
+Use coalesce for small writes
+Too many partitions → overhead
+Too few → memory pressure
+
+🔹 5️⃣ What is the difference between groupByKey and reduceByKey?
+Answer:
+groupByKey:
+Moves full data across network
+Memory intensive
+reduceByKey:
+Aggregates before shuffle
+More efficient
+Prefer reduceByKey in large datasets.
+
+🔹 6️⃣ How do you handle late-arriving data in batch pipelines?
+Answer:
+Maintain watermark-like logic in batch
+Use effective_date columns
+Reprocess affected partitions
+Maintain re-run capability
+Design for corrections — not perfection.
+
+🔹 7️⃣ How do you debug “job stuck at 99%”?
+Answer:
+Check:
+Skewed partitions
+Single long-running task
+Shuffle spill to disk
+Executor memory usage
+GC overhead
+Often one partition is causing delay.
+
+🔹 8️⃣ How do you design fact and dimension tables in Lakehouse?
+Answer:
+Fact:
+Large, transactional
+Partition by date
+Surrogate keys
+Dimension:
+Smaller
+SCD Type 2 for history
+Indexed join keys
+Gold layer must support BI efficiency.
+
+🔹 9️⃣ How do you secure secrets in Databricks?
+Answer:
+Use secret scopes
+Integrate with Azure Key Vault
+Avoid hardcoding credentials
+Role-based access control
+Security is part of data engineering.
+
+🔟 How do you handle partial pipeline failures?
+Answer:
+Idempotent writes
+Checkpointing
+Retry logic
+Dead-letter queues
+Logging + alerting
+Production maturity = failure recovery design?
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+🔷 Explain the latest data project you have worked on in brief
+
+🔷 How are you ingesting Data in Pipeline from different sources and how are you storing them in ADLS?
+
+🔷 Which format do you use to store data in ADLS? Why you choose this file format?
+
+🔷 How do you time travel in the Delta Table? Have you ever used this in your project? If yes, when?
+
+🔷 How many notebooks did you use in your Silver Layer? How you divide the data processing in different notebooks, on what basis?
+
+🔷 Suppose we had a notebook code written in Scala. Now the person who wrote the code moved out of the company. There is noone else in the team who knows Scala. They only knows PySpark. Then How can you use this Scala code in your system without onboarding any new Scala resource?
+
+🔷 What kind of Data Modelling you have used in your gold layer? Did you have any experience with Data Mart? If yes, please explain how you have designed it in your project?
+
+🔷 Did you lead any team? How do you encourage and motivate your team member?
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+I. Cluster Configuration
+
+1. What types of compute or clusters have you used in Databricks, and when would you choose each?
+2. What is the difference between all-purpose compute and job compute?
+3. What is your Databricks Runtime version, and how do you decide which runtime to use?
+4. How do autoscaling and auto-termination work? How do they affect cost and execution?
+5. A cluster takes approximately eight minutes to start, delaying a scheduled job. What options would you investigate to reduce startup delays?
+6. If a Databricks job fails, does its job compute automatically terminate? Explain how this depends on the job and compute configuration.
+
+II. Performance & Cost
+
+7. A pipeline that normally completes in 30 minutes now takes two hours. How would you investigate the issue in ADF and Databricks?
+8. How do you reduce cluster costs without unnecessarily increasing job execution time?
+9. How do you monitor cluster utilization and identify failed or slow-running tasks?
+10. How would you investigate a sudden increase in execution time using the Spark UI, driver logs, and executor logs?
+11. What are DBUs in Databricks, and how do they relate to platform usage and cost?
+
+III. Practical Project Questions
+
+12. How do you choose cluster size and configuration based on data volume, workload characteristics, concurrency, and execution time?
+13. What steps would you take if scaling up the cluster did not improve performance?
+14. How do you decide whether a workload should use job compute or shared interactive compute?
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Azure Databricks Real-Time Scenario-Based Interview Questions :-
+
+1. How would you process 100 GB of daily data in Azure Databricks using PySpark?
+
+2. If a Databricks job fails halfway through execution, how would you restart it without reprocessing the entire dataset?
+
+3. How would you implement incremental data loading in Databricks using Delta Lake?
+
+4. Suppose you receive multiple CSV files every day in ADLS Gen2. How would you dynamically read and process all files using PySpark?
+
+5. How would you handle duplicate records while performing an upsert operation into a Delta table?
+
+6. If a PySpark job is running slowly, how would you identify and resolve performance issues?
+
+7. What would you do if a DataFrame contains millions of records and causes an out-of-memory error?
+
+8. How would you handle schema evolution when new columns are added to incoming source files?
+
+9. Suppose one customer has multiple records with different update timestamps. How would you retain only the latest record using PySpark?
+
+10. How would you implement SCD Type 1 and SCD Type 2 using Delta Lake?
+
+11. How would you handle corrupted, null, and invalid records during data processing?
+
+12. What is data skew in Spark, and how would you resolve it in a real-time project?
+
+13. How would you optimize a Delta table containing billions of records?
+
+14. What is the difference between repartition() and coalesce(), and when would you use each in a real-time project?
+
+15. How would you implement a Bronze, Silver, and Gold architecture using the Medallion Architecture?
+
+16.Suppose a Databricks notebook needs to process different source tables dynamically. How would you implement parameterization?
+
+17. How would you securely connect Azure Databricks to ADLS Gen2 using Azure Key Vault or managed identities?
+
+18. How would you schedule and monitor Databricks jobs and configure failure notifications?
+
+19. How would you process streaming data continuously using Structured Streaming and Auto Loader?
+
+20. Suppose your Databricks pipeline processes incorrect data in production. How would you troubleshoot the issue and recover the previous Delta table version using Time Travel?
+++++++++++++++++++++++++++++++++++++++++++
+art 42 – Databricks Integration, Governance & Emerging Capabilities | Interview Questions
+
+I. Integration & Connectivity
+
+1. How do you connect Azure Data Factory to Databricks and pass pipeline parameters to a notebook?
+2. How would you connect Azure Data Lake Storage Gen2 to an Azure Databricks workspace? What authentication options would you consider?
+3. What is the difference between accessing ADLS directly through a storage path and using DBFS mounts? What limitations or governance considerations affect the choice?
+4. How would you move data from one cloud platform into Databricks when the source already exposes a JDBC connection but has a different schema from the target?
+5. What is Delta Sharing, and when would you use it to share data across teams or organizations?
+6. What is Lakehouse Federation (sometimes referred to as query federation), and when is querying an external data source preferable to ingesting its data first?
+
+II. Governance & Platform
+
+7. How can you verify whether Unity Catalog is enabled and being used in a Databricks workspace?
+8. What are access tokens used for in Databricks, and what security practices should be followed when managing them?
+9. Can Databricks run without a cloud service? Explain the relationship between Databricks, its compute environment, and the underlying platform.
+
+III. AI in Databricks
+
+10. What AI-assisted capabilities are available in Databricks to help analysts explore data or write SQL?
+11. Have you used AI capabilities in Databricks? Explain the use case, how users interact with them, and any governance or accuracy considerations.
+++++++++++++++++++++++++++++++++++++++++++++++++++++
+𝗔𝘇𝘂𝗿𝗲 𝗗𝗮𝘁𝗮 𝗙𝗮𝗰𝘁𝗼𝗿𝘆 (𝗔𝗗𝗙)
+1. How do you design a metadata-driven pipeline for multiple source systems
+2. How do you implement incremental loading using watermark columns?
+3. How do you handle dynamic file names and folder structures in ADF?
+
+𝗔𝘇𝘂𝗿𝗲 𝗗𝗮𝘁𝗮𝗯𝗿𝗶𝗰𝗸𝘀
+4. What is the difference between cache() and persist() in Spark ?
+5. How do you optimize a job that is taking 2+ hours to process large parquet files
+6. How do you handle schema evolution in Delta Lake?
+
+𝗔𝘇𝘂𝗿𝗲 𝗦𝘁𝗼𝗿𝗮𝗴𝗲 & 𝗗𝗮𝘁𝗮 𝗟𝗮𝗸𝗲
+7. Difference between ADLS Gen2 and Blob Storage?
+8. How do you manage folder-level security in ADLS?
+
+𝗔𝘇𝘂𝗿𝗲 𝗦𝗬𝗡𝗔𝗣𝗦𝗘 / 𝗦𝗤𝗟
+9. How do you design partition strategy for large fact tables?
+10. How do you troubleshoot long-running stored procedures in Azure SQL or Synapse?
+
+𝗥𝗲𝗮𝗹 𝗦𝗰𝗲𝗻𝗮𝗿𝗶𝗼 𝗧𝗵𝗮𝘁 𝗗𝗲𝗰𝗶𝗱𝗲𝘀 𝗦𝗲𝗹𝗲𝗰𝘁𝗶𝗼𝗻
+11. A daily pipeline loads 50M records. One day, it loads duplicate data due to reprocessing.
+
+↳ How will you identify the root cause? How will you fix it?
+ How will you prevent it permanently?
+ +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ Azure Data Factory Real-Time Scenario-Based Interview Questions :-
+
+1. How would you design an ADF pipeline to copy data from multiple SQL Server tables into Azure Data Lake Storage Gen2?
+
+2. If an ADF pipeline fails halfway through execution, how would you restart it without processing already completed data?
+
+3. How would you implement an incremental data load using a watermark or LastModifiedDate column?
+
+4. Suppose you need to load 100 tables from Azure SQL Database into ADLS Gen2. How would you design a metadata-driven pipeline?
+
+5. How would you handle duplicate records while loading data from a source system into Azure SQL Database?
+
+6. If a Copy Activity takes longer than expected, how would you identify and resolve the performance bottleneck?
+
+7. How would you securely connect ADF to Azure SQL Database using Azure Key Vault?
+
+8. How would you implement error handling and failure notifications in an ADF pipeline?
+
+9. Suppose a source file arrives late in ADLS Gen2. How would you trigger the pipeline only after the file is available?
+
+10. How would you process multiple files dynamically from an Azure Blob Storage container?
+
+11. What would you do if a Stored Procedure Activity fails during pipeline execution?
+
+12. How would you implement a daily scheduled pipeline that processes only the previous day's data?
+
+13. How would you pass dynamic table names, file names, and folder paths into a reusable pipeline?
+
+14. Suppose a pipeline needs to execute 50 activities in a specific sequence. How would you manage dependencies using control flow activities?
+
+15. How would you migrate an existing SSIS package to Azure Data Factory?
+
+16. How would you handle schema changes when source columns are added or removed?
+
+17. How would you implement a pipeline that copies data from an on-premises SQL Server to Azure Data Lake using Self-Hosted Integration Runtime?
+
+18. If multiple pipelines need to execute simultaneously, how would you manage concurrency and avoid overloading the source database?
+
+19. How would you implement a parent-child pipeline architecture using Execute Pipeline Activity?
+
+20. How would you monitor pipeline failures, track execution history, and troubleshoot issues using Azure Monitor and ADF monitoring?
+++++++++++++++++++++++++++++++++++++++++++
+Databricks Data Engineering Interview Questions
+EXP - 5+ Years
+
+1️⃣ How would you design a multi-hop Medallion architecture for a large-scale data platform?
+2️⃣ A streaming job starts processing duplicate events. How would you identify and fix the issue?
+3️⃣ How do you optimize a Delta Lake table with billions of records?
+4️⃣ How would you process late-arriving data in a Structured Streaming pipeline?
+
+5️⃣ What factors do you consider before enabling Photon for a workload?
+6️⃣ How would you handle schema evolution without breaking downstream pipelines?
+7️⃣ How do you choose between broadcast, shuffle hash, and sort merge joins in Spark?
+8️⃣ A Spark job frequently runs out of memory. How would you troubleshoot it?
+
+9️⃣ How would you design an idempotent ETL pipeline in Databricks?
+1️⃣0️⃣ When would you use Auto Loader instead of a traditional batch ingestion process?
+1️⃣1️⃣ How would you isolate workloads for multiple teams in a shared Databricks workspace?
+1️⃣2️⃣ How do you optimize Spark partitioning for large-scale joins?
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+1️⃣ Design a real-time trip data pipeline like Uber handling millions of events per second
+2️⃣ How would you process streaming location data using Apache Kafka and Apache Spark?
+3️⃣ Write a SQL query to find peak ride hours for each city
+4️⃣ How would you optimize a slow-running SQL query on a billion-row trip table?
+5️⃣ Design a scalable ETL pipeline for ride, payment, and customer data
+
+6️⃣ Explain partitioning and bucketing in Apache Spark with real-world use cases
+7️⃣ How would you handle late-arriving ride events in streaming pipelines?
+8️⃣ Write PySpark logic to process nested JSON trip data
+9️⃣ How do you ensure fault tolerance in distributed data pipelines?
+🔟 Find the longest substring without repeating characters
+
+1️⃣1️⃣ Find top K frequent elements in a large dataset
+1️⃣2️⃣ How would you design surge pricing analytics architecture?
+1️⃣3️⃣ Design a data warehouse schema for ride analytics and driver earnings
+1️⃣4️⃣ How would you detect and handle data skew in Spark jobs?
+1️⃣5️⃣ How would you design a fraud detection pipeline for suspicious ride transactions?
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+PayPal 𝗼𝗳𝗳𝗲𝗿𝗲𝗱 𝗮 𝗗𝗮𝘁𝗮 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿 𝗮 𝗽𝗮𝗰𝗸𝗮𝗴𝗲 𝗼𝗳 ₹𝟯𝟬 𝗟𝗣𝗔! 💰
+
+Position: 𝗗𝗮𝘁𝗮 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿
+Experience: 𝟱+ 𝘆𝗲𝗮𝗿𝘀
+
+
+𝗥𝗼𝘂𝗻𝗱 𝟭 – 𝗧𝗲𝗰𝗵𝗻𝗶𝗰𝗮𝗹 𝟭 (𝗦𝗤𝗟 | 𝗣𝘆𝘁𝗵𝗼𝗻 | 𝗘𝗧𝗟)
+1️⃣ Explain the difference between OLTP and OLAP with real-world examples.
+2️⃣ What is the difference between INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL OUTER JOIN?
+3️⃣ What is the difference between COUNT(*) and COUNT(column_name)?
+4️⃣ Explain UNION vs. UNION ALL. When would you use each?
+5️⃣ Given a list of transactions, write Python code to calculate the total transaction amount for each customer.
+6️⃣ Write a SQL query to identify users who retried a failed payment within five minutes.
+
+𝗥𝗼𝘂𝗻𝗱 𝟮 – 𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱 𝗧𝗲𝗰𝗵𝗻𝗶𝗰𝗮𝗹 (𝗦𝗤𝗟 | 𝗦𝗽𝗮𝗿𝗸 | 𝗣𝗲𝗿𝗳𝗼𝗿𝗺𝗮𝗻𝗰𝗲 𝗧𝘂𝗻𝗶𝗻𝗴)
+1️⃣ How would you optimize a slow-running SQL query on billions of transaction records?
+2️⃣ Write a SQL query to find the second-highest transaction amount for each customer.
+3️⃣ How would you identify users who made transactions on three or more consecutive days?
+4️⃣ Explain how you would handle data skew and optimize joins in Apache Spark.
+5️⃣ What is the difference between repartition() and coalesce() in PySpark?
+6️⃣ How would you debug a Spark job experiencing excessive shuffle and long execution times?
+
+𝗥𝗼𝘂𝗻𝗱 𝟯 – 𝗗𝗮𝘁𝗮 𝗠𝗼𝗱𝗲𝗹𝗶𝗻𝗴 & 𝗦𝘆𝘀𝘁𝗲𝗺 𝗗𝗲𝘀𝗶𝗴𝗻
+1️⃣ How would you design a scalable ETL pipeline to process millions of payment transactions?
+2️⃣ How would you prevent duplicate transactions when a pipeline retries after failure?
+3️⃣ How would you handle late-arriving events and out-of-order payment updates?
+4️⃣ Design a data warehouse for payments, customers, merchants, refunds, and chargebacks.
+5️⃣ How would you implement incremental data loading and historical backfills?
+6️⃣ What data quality checks would you implement before publishing financial reports?
+
+𝗥𝗼𝘂𝗻𝗱 𝟰 – 𝗠𝗮𝗻𝗮𝗴𝗲𝗿𝗶𝗮𝗹 / 𝗕𝗲𝗵𝗮𝘃𝗶𝗼𝗿𝗮𝗹
+1️⃣ Tell me about a critical data pipeline failure you resolved. What was the root cause?
+2️⃣ Describe a time you optimized a slow or expensive data pipeline.
+3️⃣ How do you ensure data accuracy when processing financial transactions?
+4️⃣ How do you handle changing business requirements and conflicting priorities?
+5️⃣ Explain a complex data engineering project you owned from ingestion to reporting?
+++++++++++++++++++++++++++++++++++++++++++++++++++
+SQL Real-Time Scenario-Based Interview Questions :-
+
+1. How would you find the second-highest salary from an Employee table without using the TOP keyword?
+
+2. How would you identify duplicate records in a table and delete duplicates while keeping only one record?
+
+3. How would you find employees whose salary is greater than their department's average salary?
+
+4. How would you retrieve the top 3 highest-paid employees from each department?
+
+5. How would you find employees who joined in the last 30 days?
+
+6. How would you identify customers who have not placed any orders?
+
+7. How would you find the latest transaction record for each customer?
+
+8. How would you calculate a running total of sales for each customer?
+
+9. How would you find employees who earn the same salary within a department?
+
+10. How would you identify missing dates in a transaction table?
+
+11. How would you find customers who placed orders on three consecutive days?
+
+12. How would you retrieve the first and last transaction for each customer?
+
+13. How would you find departments that have more than 10 employees?
+
+14. How would you compare two tables and identify records that exist in one table but not the other?
+
+15. How would you update records in one table using data from another table?
+
+16. How would you find the percentage contribution of each product to total sales?
+
+17. How would you identify customers who placed more than five orders in a month?
+
+18. How would you delete records older than one year while keeping the latest records?
+
+19. How would you pivot rows into columns to generate a monthly sales report?
+
+20. A SQL query takes 10 minutes to execute on a table containing millions of records. How would you troubleshoot and optimize its performance?
++++++++++++++++++++++++++++++++++++++++
+Azure Databricks Real-Time Scenario-Based Interview Questions :-
+
+1. How would you process 100 GB of daily data in Azure Databricks using PySpark?
+
+2. If a Databricks job fails halfway through execution, how would you restart it without reprocessing the entire dataset?
+
+3. How would you implement incremental data loading in Databricks using Delta Lake?
+
+4. Suppose you receive multiple CSV files every day in ADLS Gen2. How would you dynamically read and process all files using PySpark?
+
+5. How would you handle duplicate records while performing an upsert operation into a Delta table?
+
+6. If a PySpark job is running slowly, how would you identify and resolve performance issues?
+
+7. What would you do if a DataFrame contains millions of records and causes an out-of-memory error?
+
+8. How would you handle schema evolution when new columns are added to incoming source files?
+
+9. Suppose one customer has multiple records with different update timestamps. How would you retain only the latest record using PySpark?
+
+10. How would you implement SCD Type 1 and SCD Type 2 using Delta Lake?
+
+11. How would you handle corrupted, null, and invalid records during data processing?
+
+12. What is data skew in Spark, and how would you resolve it in a real-time project?
+
+13. How would you optimize a Delta table containing billions of records?
+
+14. What is the difference between repartition() and coalesce(), and when would you use each in a real-time project?
+
+15. How would you implement a Bronze, Silver, and Gold architecture using the Medallion Architecture?
+
+16.Suppose a Databricks notebook needs to process different source tables dynamically. How would you implement parameterization?
+
+17. How would you securely connect Azure Databricks to ADLS Gen2 using Azure Key Vault or managed identities?
+
+18. How would you schedule and monitor Databricks jobs and configure failure notifications?
+
+19. How would you process streaming data continuously using Structured Streaming and Auto Loader?
+
+20. Suppose your Databricks pipeline processes incorrect data in production. How would you troubleshoot the issue and recover the previous Delta table version using Time Travel?
